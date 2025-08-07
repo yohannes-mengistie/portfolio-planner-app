@@ -1,0 +1,19 @@
+{
+  "assets": [
+    {
+      "name": "EthioTelecom",
+      "type": "stock",
+      "return": 0.2
+    },
+    {
+      "name": "Ethiopian Government Bond",
+      "type": "bond",
+      "yield": 0.1
+    },
+    {
+      "name": "BIRR",
+      "type": "cash",
+      "interest": 0.07
+    }
+  ]
+}
